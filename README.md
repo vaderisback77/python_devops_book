@@ -99,13 +99,13 @@ Updates on new material post book release.
 ![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCNDfiL0D1LUeKWAkRE1xO5Q?label=YouTube%20Subscribers&style=social)
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Rust for Data Engineering (part 4 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/X0Orsth6iwY)
+- [Rust Programming: on edX #Shorts](https://www.youtube.com/shorts/CDcEdO8qpgk)
+- [Rust for Data Engineering (part 3 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/2EU0UApjSMc)
+- [Machine Learning Operations: on edX #Shorts](https://www.youtube.com/shorts/qz2MQxYFDgQ)
+- [Large Language Model Operations (LLMOps): on edX #Shorts](https://www.youtube.com/shorts/FXpYi_BTD4A)
 - [Introduction to Cloud Computing: on edX #Shorts](https://www.youtube.com/shorts/K7NKL7uqSuk)
 - [Rust for Data Engineering (part 2 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/jyA64dbndns)
-- [Generative AI Fundamentals: on edX #Shorts](https://www.youtube.com/shorts/edIXF3aSw_k)
-- [AI Tooling: on Coursera #Shorts](https://www.youtube.com/shorts/tmmRuz4fG_8)
-- [Data Engineering Foundations: on edX #Shorts](https://www.youtube.com/shorts/fs_z_T33Kik)
-- [Rust for Data Engineering (part 1 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/EP1hCIyL-48)
-- [Security for AI Applications: new on Coursera #Shorts](https://www.youtube.com/shorts/n9NRBmjKX5U)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 ### Kennedy Behrman
