@@ -99,13 +99,13 @@ Updates on new material post book release.
 ![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCNDfiL0D1LUeKWAkRE1xO5Q?label=YouTube%20Subscribers&style=social)
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Rust webinar: from zero to a working Rust setup in VS Code](https://www.youtube.com/watch?v=pSV6beho9LE)
 - [New on Coursera: Agentic Data Science, 6 courses #Shorts](https://www.youtube.com/shorts/4bDxvEoK-xk)
 - [Reinvent yourself, wherever you are starting from (free guide)](https://www.youtube.com/watch?v=wkZLR6F5v58)
 - [Rust for Data Engineering (part 4 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/X0Orsth6iwY)
 - [Rust Programming: on edX #Shorts](https://www.youtube.com/shorts/CDcEdO8qpgk)
 - [Rust for Data Engineering (part 3 of 4): on Coursera #Shorts](https://www.youtube.com/shorts/2EU0UApjSMc)
 - [Machine Learning Operations: on edX #Shorts](https://www.youtube.com/shorts/qz2MQxYFDgQ)
-- [Large Language Model Operations (LLMOps): on edX #Shorts](https://www.youtube.com/shorts/FXpYi_BTD4A)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 ### Kennedy Behrman
